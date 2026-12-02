@@ -1,0 +1,60 @@
+name: Báo lỗi NearU (bản thử nghiệm)
+description: Gửi lỗi bạn gặp khi dùng thử NearU trên Windows.
+title: "[NearU beta] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Báo cáo này sẽ hiển thị **công khai**. Hãy che địa chỉ email, token, key (khóa), mật khẩu và thông tin cá nhân trong cả chữ lẫn ảnh trước khi gửi. **Không gửi log thô** hoặc tệp cấu hình.
+
+        **Không có tài khoản GitHub?** Gửi trực tiếp cho người đã mời bạn thử NearU bản mô tả đã che thông tin: phiên bản NearU, phiên bản Windows, mục hoặc nút đang dùng, các bước, kết quả mong đợi và kết quả thực tế.
+  - type: input
+    id: version
+    attributes:
+      label: Phiên bản hoặc tag NearU
+      description: Ghi phiên bản trên ứng dụng hoặc tag ở trang tải. Nếu không rõ, ghi “không rõ”.
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Phiên bản Windows
+      placeholder: "Ví dụ: Windows 11 24H2"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Bạn đang ở mục nào hoặc vừa nhấn nút nào?
+      placeholder: "Nếu lỗi xảy ra khi mở ứng dụng, ghi “Khởi động”."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước để gặp lại lỗi
+      description: Kể lần lượt những gì bạn đã làm, bắt đầu từ lúc mở NearU.
+      placeholder: |
+        1. Mở NearU…
+        2. Chọn…
+        3. Nhấn…
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Bạn mong đợi điều gì xảy ra?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Thực tế đã xảy ra điều gì?
+      description: Mô tả những gì bạn thấy sau bước cuối.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Ảnh chụp hoặc thông báo lỗi (không bắt buộc)
+      description: Chỉ đính kèm ảnh đã che thông tin hoặc chép phần thông báo cần thiết. Nhớ che email, token và key. Không gửi log thô.
